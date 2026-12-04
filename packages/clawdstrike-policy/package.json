@@ -21,14 +21,14 @@
   },
   "dependencies": {
     "@clawdstrike/adapter-core": "file:../clawdstrike-adapter-core",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "lru-cache": "^11.2.2"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^25.2.0",
     "typescript": "^5.9.3",
-    "vitest": "^4.0.18"
+    "vitest": "^4.1.11"
   },
   "files": [
     "dist"
